@@ -1,5 +1,4 @@
-# weather
-NOAA weather app
+# YESAA
 
 A personal weather app for the iPhone Home Screen. Plain HTML, CSS and JavaScript, with no build step: serve this folder over HTTPS and it runs.
 
