@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weather</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A personal weather app using NOAA forecasts.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Weather">
+<meta name="theme-color" content="#EEF2F5">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="tabs" aria-label="Favorite places"></nav>
+<main id="place"></main>
+<section id="favorites" class="card pad">
+  <h2>Search and favorites</h2>
+  <form id="find">
+    <label for="q">City or ZIP code</label>
+    <div class="row"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Boise, ID"><button class="primary">Search</button></div>
+  </form>
+  <div id="found" aria-live="polite"></div>
+  <div id="ranked"></div>
+</section>
+<footer>Forecast, warnings, station readings and radar: NOAA / National Weather Service. Map: USGS. Second forecast, UV index and place search: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Don't rely on this app alone for emergency warnings.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
